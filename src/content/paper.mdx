@@ -1,4 +1,4 @@
-import { KeyFindingCallout } from "@peerbots/core/papers";
+import { KeyFindingCallout, PaperAbstract } from "@peerbots/core/papers";
 import { FaceExplorer } from "../components/FaceExplorer";
 import {
   FigureAgreementScatter,
@@ -7,17 +7,28 @@ import {
   FigureLikertDistributions,
 } from "../components/PaperFigures";
 
-<section id="abstract">
-
-## Abstract
-
-Screen-based robot faces are widely used in social robotics, yet small visual choices—removing a mouth or pupils, lowering eyelids, or adding rosy cheeks—can strongly shift how people perceive a robot's personality and suitable roles. In this study, we replicate a classic 17-condition single-feature robot face design experiment using modern 3D Vizij robot faces across seven 5-point Likert perception scales and eight job suitability categories.
+<PaperAbstract
+  tldr="Baseline-relative perception shifts from 17 single-feature robot face edits replicated closely across 112 condition–scale pairs (Pearson r = .84)."
+  keywords={[
+    "Social Robotics",
+    "Robot Face Design",
+    "Replication Study",
+    "Human-Robot Interaction",
+  ]}
+>
+  <p>
+    Screen-based robot faces are widely used in social robotics, yet small visual
+    choices—removing a mouth or pupils, lowering eyelids, or adding rosy cheeks—can
+    strongly shift how people perceive a robot&apos;s personality and suitable roles. In
+    this study, we replicate a classic 17-condition single-feature robot face design
+    experiment using modern 3D Vizij robot faces across seven 5-point Likert perception
+    scales and eight job suitability categories.
+  </p>
+</PaperAbstract>
 
 <KeyFindingCallout title="High Cross-Study Agreement (Pearson r = .84)">
   Across 112 condition–scale pairs (16 single-feature modifications × 7 perception scales), baseline-relative shifts replicated closely between the Original cohort (N = 50) and our Replication cohort (N = 68). Removing core expressive features (No mouth, No pupils, Eyelids) consistently reduced friendliness, trustworthiness, and likability, while Cheeks strongly increased perceived femininity in both studies.
 </KeyFindingCallout>
-
-</section>
 
 <FaceExplorer />
 
