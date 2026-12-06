@@ -1,0 +1,62 @@
+import { KeyFindingCallout } from "@peerbots/core/papers";
+import { FaceExplorer } from "../components/FaceExplorer";
+import {
+  FigureAgreementScatter,
+  FigureBaselineEffects,
+  FigureJobSuitability,
+  FigureLikertDistributions,
+} from "../components/PaperFigures";
+
+<section id="abstract">
+
+## Abstract
+
+Screen-based robot faces are widely used in social robotics, yet small visual choices—removing a mouth or pupils, lowering eyelids, or adding rosy cheeks—can strongly shift how people perceive a robot's personality and suitable roles. In this study, we replicate a classic 17-condition single-feature robot face design experiment using modern 3D Vizij robot faces across seven 5-point Likert perception scales and eight job suitability categories.
+
+<KeyFindingCallout title="High Cross-Study Agreement (Pearson r = .84)">
+  Across 112 condition–scale pairs (16 single-feature modifications × 7 perception scales), baseline-relative shifts replicated closely between the Original cohort (N = 50) and our Replication cohort (N = 68). Removing core expressive features (No mouth, No pupils, Eyelids) consistently reduced friendliness, trustworthiness, and likability, while Cheeks strongly increased perceived femininity in both studies.
+</KeyFindingCallout>
+
+</section>
+
+<FaceExplorer />
+
+<section id="likert-distributions">
+
+## Ordinal Likert Rating Distributions
+
+Rather than summarizing ordinal 1–5 ratings by means alone—which can obscure skew and bimodality—the diverging stacked bar chart below displays the full response distribution for every condition. By default, bars are normalized to **100% share** so the Original (N = 50) and Replication (N = 68) cohorts can be compared directly without sample-size distortion.
+
+<FigureLikertDistributions />
+
+</section>
+
+<section id="baseline-effects">
+
+## Baseline-Relative Effects & Confidence Intervals
+
+To quantify how each single-feature edit shifts perception relative to each study's own Baseline face, Figure 5 plots mean paired deviations (Δ) with 95% confidence intervals. Use the scale tabs or the **Significant Δ only** filter to inspect where the two cohorts diverged (Welch's t-test, p < .05).
+
+<FigureBaselineEffects />
+
+</section>
+
+<section id="job-suitability">
+
+## Job & Role Suitability
+
+Participants also selected which real-world jobs each robot face would be suitable for. Hover any cell in either heatmap to highlight the corresponding condition and role across both studies simultaneously.
+
+<FigureJobSuitability />
+
+</section>
+
+<section id="cross-study-agreement">
+
+## Cross-Study Agreement
+
+Plotting Original baseline-relative deviations against Replication deviations across all 112 condition–scale pairs reveals strong overall agreement (r = .84). Click any scale in the legend to isolate it, or toggle **Zoom Cluster** to inspect the dense central region.
+
+<FigureAgreementScatter />
+
+</section>
