@@ -1,1 +1,0 @@
-{"root":["./src/App.tsx","./src/main.tsx","./src/paper.config.ts","./src/vite-env.d.ts","./src/components/FaceExplorer.tsx","./src/components/PaperFigures.tsx","./src/components/RobotFaceIcon.tsx","./src/context/PaperExplorerContext.tsx","./src/data/faces.ts","./src/data/scales.ts","./src/data/studyResults.ts"],"version":"5.9.3"}
