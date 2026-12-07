@@ -17,7 +17,6 @@ export default function App() {
           <PaperHeader
             venue={PAPER_CONFIG.venue}
             title={PAPER_CONFIG.title}
-            subtitle={PAPER_CONFIG.subtitle}
             authors={PAPER_CONFIG.authors}
             affiliations={PAPER_CONFIG.affiliations}
             links={PAPER_CONFIG.links}

@@ -7,8 +7,6 @@ import type {
 export const PAPER_CONFIG = {
   venue: "Accepted Paper · Peerbots Research",
   title: "Replicating Robot Face Design Guidelines",
-  subtitle:
-    "An interactive companion examining how 17 single-feature facial modifications shape perceived friendliness, trustworthiness, gender, intelligence, human-likeness, age, likability, and job suitability across original and replication cohorts.",
   authors: [
     { name: "Peerbots Research Team", affiliationIndices: [1], corresponding: true },
   ] satisfies PaperAuthor[],
