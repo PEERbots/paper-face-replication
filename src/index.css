@@ -1,0 +1,57 @@
+@import "tailwindcss";
+@import "@peerbots/core/theme";
+
+@layer base {
+  html {
+    scroll-behavior: smooth;
+    font-family: var(--font-sans, "Avenir", "Nunito", system-ui, sans-serif);
+  }
+}
+
+.paper-prose h2 {
+  margin-top: 2.5rem;
+  margin-bottom: 0.75rem;
+  font-size: 1.5rem;
+  font-weight: 800;
+  letter-spacing: -0.02em;
+  color: #0f172a;
+  scroll-margin-top: 2rem;
+}
+
+.paper-prose h3 {
+  margin-top: 1.75rem;
+  margin-bottom: 0.5rem;
+  font-size: 1.15rem;
+  font-weight: 700;
+  color: #1e293b;
+  scroll-margin-top: 2rem;
+}
+
+.paper-prose p {
+  margin-top: 0.9rem;
+  margin-bottom: 0.9rem;
+  line-height: 1.75;
+  color: #334155;
+}
+
+.paper-prose ul,
+.paper-prose ol {
+  margin: 0.9rem 0;
+  padding-left: 1.4rem;
+  color: #334155;
+  line-height: 1.7;
+}
+
+.paper-prose ul {
+  list-style-type: disc;
+}
+
+.paper-prose ol {
+  list-style-type: decimal;
+}
+
+.paper-prose a {
+  color: #0f766e;
+  text-decoration: underline;
+  text-underline-offset: 2px;
+}

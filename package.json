@@ -1,0 +1,34 @@
+{
+  "name": "paper-face-replication",
+  "private": true,
+  "version": "0.1.0",
+  "type": "module",
+  "engines": {
+    "node": ">=22.0.0"
+  },
+  "scripts": {
+    "dev": "vite",
+    "build": "tsc -b && vite build",
+    "preview": "vite preview",
+    "typecheck": "tsc --noEmit"
+  },
+  "dependencies": {
+    "@base-ui/react": "^1.7.0",
+    "@mdx-js/react": "^3.1.0",
+    "@peerbots/core": "github:PEERbots/peerbots-core#feat/papers-and-charts",
+    "react": "^19.2.5",
+    "react-dom": "^19.2.5"
+  },
+  "devDependencies": {
+    "@mdx-js/rollup": "^3.1.0",
+    "@tailwindcss/vite": "^4.2.4",
+    "@types/mdx": "^2.0.13",
+    "@types/react": "^19.2.14",
+    "@types/react-dom": "^19.2.3",
+    "@vitejs/plugin-react": "^5.0.0",
+    "remark-gfm": "^4.0.1",
+    "tailwindcss": "^4.2.4",
+    "typescript": "^5.9.0",
+    "vite": "^7.0.0"
+  }
+}
