@@ -35,6 +35,5 @@ export const PAPER_CONFIG = {
   year      = {2026},
   note      = {Interactive companion: https://peerbots.org/research/publications}
 }`,
-  footerNote:
-    "Peerbots Research · Built with @peerbots/core/papers & @peerbots/core/charts",
+  footerNote: "© 2026 Peerbots Research",
 };
